@@ -1,14 +1,22 @@
-import { FaReact, FaPython, FaAws, FaCode } from "react-icons/fa";
-import { SiDotnet, SiJavascript, SiMysql } from "react-icons/si";
+import { FaReact, FaPython, FaAws, FaJava, FaGitAlt } from "react-icons/fa";
+import { SiDotnet, SiJavascript, SiTypescript, SiMysql, SiAmazondynamodb, SiScikitlearn, SiSwift, SiKotlin } from "react-icons/si";
+import { TbBrandCSharp } from "react-icons/tb";
 
 const skills = [
-  { name: "React", icon: <FaReact size={40} className="text-blue-500 mx-auto" /> },
+  { name: "C#", icon: <TbBrandCSharp size={40} className="text-purple-600 mx-auto" /> },
   { name: ".NET", icon: <SiDotnet size={40} className="text-indigo-600 mx-auto" /> },
   { name: "Python", icon: <FaPython size={40} className="text-yellow-500 mx-auto" /> },
+  { name: "React", icon: <FaReact size={40} className="text-blue-500 mx-auto" /> },
+  { name: "TypeScript", icon: <SiTypescript size={40} className="text-blue-600 mx-auto" /> },
   { name: "JavaScript", icon: <SiJavascript size={40} className="text-yellow-400 mx-auto" /> },
   { name: "AWS", icon: <FaAws size={40} className="text-orange-500 mx-auto" /> },
-  { name: "MySQL", icon: <SiMysql size={40} className="text-blue-600 mx-auto" /> },
-  { name: "Software Development", icon: <FaCode size={40} className="text-gray-500 mx-auto" /> },
+  { name: "DynamoDB", icon: <SiAmazondynamodb size={40} className="text-blue-700 mx-auto" /> },
+  { name: "SQL", icon: <SiMysql size={40} className="text-blue-600 mx-auto" /> },
+  { name: "scikit-learn", icon: <SiScikitlearn size={40} className="text-orange-400 mx-auto" /> },
+  { name: "Java", icon: <FaJava size={40} className="text-red-600 mx-auto" /> },
+  { name: "Git", icon: <FaGitAlt size={40} className="text-orange-600 mx-auto" /> },
+  { name: "Swift", icon: <SiSwift size={40} className="text-orange-500 mx-auto" /> },
+  { name: "Kotlin", icon: <SiKotlin size={40} className="text-purple-500 mx-auto" /> },
 ];
 
 export default function Skills() {

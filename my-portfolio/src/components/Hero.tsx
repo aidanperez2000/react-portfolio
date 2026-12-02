@@ -32,7 +32,7 @@ export default function Hero({ darkMode }: HeroProps) {
           !
         </motion.span>
       </motion.h1>
-      <p className="text-xl mt-4">Software Engineer | AI & HCI Enthusiast</p>
+      <p className="text-xl mt-4">Software Engineer | M.S. in Artificial Intelligence @ Boston University</p>
 
       <motion.a
         href="#about"
