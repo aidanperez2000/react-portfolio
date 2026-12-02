@@ -1,10 +1,8 @@
 # Set Settings > Pages > Source to GitHub Actions before the first deployment.
-name: Build and Deploy
+name: Deploy Portfolio
 
 on:
   push:
-    branches: [main]
-  pull_request:
     branches: [main]
   workflow_dispatch:
 
@@ -12,8 +10,8 @@ permissions:
   contents: read
 
 concurrency:
-  group: deploy-${{ github.ref }}
-  cancel-in-progress: true
+  group: portfolio-pages-${{ github.ref }}
+  cancel-in-progress: false
 
 defaults:
   run:
@@ -21,6 +19,7 @@ defaults:
 
 jobs:
   build:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -36,13 +35,11 @@ jobs:
       - run: npm run build
 
       - name: Upload GitHub Pages artifact
-        if: github.ref == 'refs/heads/main'
         uses: actions/upload-pages-artifact@v3
         with:
           path: my-portfolio/dist
 
   deploy:
-    if: github.ref == 'refs/heads/main'
     needs: build
     runs-on: ubuntu-latest
     permissions:
