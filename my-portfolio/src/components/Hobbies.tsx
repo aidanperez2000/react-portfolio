@@ -5,12 +5,10 @@ import "swiper/swiper-bundle.css";
 
 // Import images
 import GospelChoir from "../assets/gospelChoir.png";
+import FajitaDinner from "../assets/fajitaDinner.webp";
 import Hiking from "../assets/hiking.png";
 import RowingInWater from "../assets/rowingInWater.png";
-import RowingOnDock from "../assets/rowingOnDock.png";
 import SantaBarbara from "../assets/santaBarbara.png";
-import Sunset from "../assets/sunset.png";
-import SunsetOverBeach from "../assets/sunsetOverBeach.png";
 
 const hobbies = [
   { name: "Music", emoji: "🎵", description: "Plays Clarinet & Bass Clarinet in symphonic bands." },
@@ -21,13 +19,11 @@ const hobbies = [
 
 // List of images for the carousel
 const hobbyImages = [
-  { src: RowingInWater, alt: "Rowing on the water" },
-  { src: RowingOnDock, alt: "Rowing from a dock" },
   { src: GospelChoir, alt: "Singing in a gospel choir" },
+  { src: RowingInWater, alt: "Rowing on the water" },
+  { src: FajitaDinner, alt: "Homemade fajita dinner with peppers, tortillas, rice, and toppings" },
   { src: Hiking, alt: "Hiking at waterfall in Costa Rica" },
-  { src: SunsetOverBeach, alt: "Sunset over the ocean" },
-  { src: SantaBarbara, alt: "At the beach in Santa Barbara" },
-  { src: Sunset, alt: "Sunset on Signal Mountain" }
+  { src: SantaBarbara, alt: "At the beach in Santa Barbara" }
 ];
 
 export default function Hobbies() {
