@@ -31,8 +31,8 @@ export default function Education() {
               <li>CS506: Data Science Tools & Applications</li>
               <li>CS611: Object-Oriented Design</li>
               <li>CS640: Artificial Intelligence</li>
-              <li>Natural Language Processing</li>
-              <li>Image and Video Computing</li>
+              <li>CS585: Natural Language Processing</li>
+              <li>CS505: Image and Video Computing</li>
             </ul>
           </div>
         </div>
