@@ -23,8 +23,9 @@ const experiences: ExperienceItem[] = [
     highlights: [
       "Led the migration of a production web app from ASP.NET MVC to a React frontend and .NET 8 Web API, containerizing services and deploying them to AWS ECS/Fargate.",
       "Designed and maintained distributed data-processing workflows with AWS Step Functions, Lambda, Batch, S3, and DynamoDB.",
-      "Built and deployed machine learning models with Python, scikit-learn, and SageMaker to analyze engagement across 82+ trillion email events.",
-      "Developed REST APIs and full-stack features in C#, .NET, React, and SQL, including JWT auth, reporting, admin tools, and third-party integrations.",
+      "Built and deployed email engagement models with Python, scikit-learn, and SageMaker, drawing on a DynamoDB dataset containing 82+ trillion email events.",
+      "Built campaign management features with React, .NET, and Aurora MySQL, including server-side authorization for campaign operations.",
+      "Diagnosed intermittent HubSpot and Klaviyo OAuth errors using CloudWatch logs and traced them to database connection limits.",
       "Maintained AWS delivery infrastructure: CodePipeline, CodeBuild, CloudWatch, API Gateway, ECR, and Secrets Manager."
     ],
     logo: audiencePointLogo
@@ -59,9 +60,9 @@ export default function Experience() {
       <h2 className="text-3xl font-bold text-center">Work Experience</h2>
       <div className="mt-6 max-w-4xl mx-auto space-y-6 text-gray-700 dark:text-gray-300">
         {experiences.map(({ company, role, location, date, note, highlights, logo }) => (
-          <motion.div key={company} className="bg-white dark:bg-gray-700 p-6 rounded-xl shadow-md flex items-start"
+          <motion.div key={company} className="bg-white dark:bg-gray-700 p-6 rounded-xl shadow-md flex flex-col items-start gap-4 sm:flex-row"
             whileHover={{ scale: 1.02, boxShadow: "0px 10px 20px rgba(0, 0, 0, 0.2)" }}>
-            <img src={logo} alt={`${company} Logo`} className="w-16 h-16 mr-4 shrink-0" />
+            <img src={logo} alt={`${company} Logo`} className="w-16 h-16 shrink-0" />
             <div className="flex flex-col justify-center">
               <h3 className="text-xl font-semibold">{role} - {company}</h3>
               <p className="text-gray-600 dark:text-gray-300">{date} · {location}</p>

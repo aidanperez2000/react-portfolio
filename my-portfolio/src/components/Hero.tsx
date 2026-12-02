@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { Typewriter } from "react-simple-typewriter";
+import Sidebar from "./Sidebar";
 
 interface HeroProps {
   darkMode: boolean;
@@ -7,9 +8,9 @@ interface HeroProps {
 
 export default function Hero({ darkMode }: HeroProps) {
   return (
-    <section className="h-screen flex flex-col justify-center items-center text-center p-10">
+    <section className="min-h-[75svh] flex flex-col justify-center items-center text-center p-10">
       <motion.h1
-        className="text-5xl font-extrabold flex"
+        className="text-4xl sm:text-5xl font-extrabold flex"
         initial={{ opacity: 0, y: -20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.8 }}
@@ -32,7 +33,7 @@ export default function Hero({ darkMode }: HeroProps) {
           !
         </motion.span>
       </motion.h1>
-      <p className="text-xl mt-4">Software Engineer | M.S. in Artificial Intelligence @ Boston University</p>
+      <p className="text-xl mt-4">Software Engineer | M.S. candidate in Artificial Intelligence at Boston University</p>
 
       <motion.a
         href="#about"
@@ -43,6 +44,7 @@ export default function Hero({ darkMode }: HeroProps) {
       >
         About Me
       </motion.a>
+      <Sidebar />
     </section>
   );
 }

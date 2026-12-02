@@ -4,7 +4,7 @@ import bostonUniversityLogo from "../assets/BostonUniversity.png";
 
 export default function Education() {
   return (
-    <section id="education" className="p-10 bg-gray-100 dark:bg-gray-800 text-black">
+    <section id="education" className="p-10 bg-gray-100 dark:bg-gray-800">
       <h2 className="text-3xl font-bold text-center mb-6">Education</h2>
 
       <div className="space-y-6 max-w-3xl mx-auto">
@@ -21,7 +21,7 @@ export default function Education() {
             <h3 className="text-lg font-semibold">Activities:</h3>
             <p className="text-gray-700 dark:text-gray-300">
               <span className="font-semibold">MedAIHack</span>: worked on a team in a healthcare AI hackathon
-              to build a machine learning model for acute tabular injury prediction (0.424 log loss).
+              to build a machine learning model for predicting acute injury from tabular data (0.424 log loss).
             </p>
           </div>
 
@@ -30,6 +30,9 @@ export default function Education() {
             <ul className="list-disc list-inside text-gray-700 dark:text-gray-300 text-center">
               <li>CS506: Data Science Tools & Applications</li>
               <li>CS611: Object-Oriented Design</li>
+              <li>CS640: Artificial Intelligence</li>
+              <li>Natural Language Processing</li>
+              <li>Image and Video Computing</li>
             </ul>
           </div>
         </div>
