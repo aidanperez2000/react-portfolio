@@ -5,6 +5,7 @@ import "swiper/swiper-bundle.css";
 
 // Import images
 import GospelChoir from "../assets/gospelChoir.png";
+import FajitaDinner from "../assets/fajitaDinner.webp";
 import Hiking from "../assets/hiking.png";
 import RowingInWater from "../assets/rowingInWater.png";
 import SantaBarbara from "../assets/santaBarbara.png";
@@ -20,6 +21,7 @@ const hobbies = [
 const hobbyImages = [
   { src: GospelChoir, alt: "Singing in a gospel choir" },
   { src: RowingInWater, alt: "Rowing on the water" },
+  { src: FajitaDinner, alt: "Homemade fajita dinner with peppers, tortillas, rice, and toppings" },
   { src: Hiking, alt: "Hiking at waterfall in Costa Rica" },
   { src: SantaBarbara, alt: "At the beach in Santa Barbara" }
 ];
